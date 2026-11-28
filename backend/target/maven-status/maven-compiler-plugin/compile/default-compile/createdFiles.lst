@@ -1,0 +1,5 @@
+com\campusfix\api\Issue.class
+com\campusfix\api\CampusFixApplication.class
+com\campusfix\api\AiService.class
+com\campusfix\api\ApiController.class
+com\campusfix\api\IssueRepository.class
