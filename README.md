@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusFix AI — Smart Campus Issue Management System
 
 A full-stack college issue/maintenance reporting application.
@@ -70,3 +71,7 @@ Open the local URL printed by Vite (normally `http://localhost:5173`).
 
 ## Notes
 This is a portfolio/demo project, not a production-ready system. Before production use, add proper authentication, authorization, rate limiting, audit logs, and secure secret management. Do not commit API keys or database passwords.
+=======
+# CampusFix-AI-Software-development-project
+AI-Powered Smart Campus Issue Management System
+>>>>>>> 50aafe66f5b7fb19b7fdb867b128f41185d5dea6
